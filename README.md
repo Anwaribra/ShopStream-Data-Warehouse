@@ -7,7 +7,7 @@ The project ingests e-commerce datasets (customers, orders, products, events) fr
 ---
 
 ## Pipeline Flow
-![Pipeline Architecture](docs\PipelineArchitectur.jpg) 
+![Pipeline Architecture](docs/PipelineArchitectur.jpg) 
 
 1. **Ingestion**: Kafka producers fetch data from DummyJSON API and publish events.  
 2. **Bronze Layer**: Spark Structured Streaming consumes Kafka topics and writes raw JSON data to PostgreSQL `bronze.raw_events` table.  
